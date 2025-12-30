@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>未来章鱼科普站 - Octopus Future</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="45" fill="url(#octopusGradient)" opacity="0.9"/>
+                    <path d="M30 40 Q20 30 15 20 L10 10" stroke="#00ffff" stroke-width="2" fill="none"/>
+                    <path d="M70 40 Q80 30 85 20 L90 10" stroke="#00ffff" stroke-width="2" fill="none"/>
+                    <path d="M20 50 L10 60" stroke="#00ffff" stroke-width="2" fill="none"/>
+                    <path d="M80 50 L90 60" stroke="#00ffff" stroke-width="2" fill="none"/>
+                    <path d="M30 60 Q20 70 15 80 L10 90" stroke="#00ffff" stroke-width="2" fill="none"/>
+                    <path d="M70 60 Q80 70 85 80 L90 90" stroke="#00ffff" stroke-width="2" fill="none"/>
+                    <circle cx="40" cy="45" r="5" fill="#ffffff"/>
+                    <circle cx="60" cy="45" r="5" fill="#ffffff"/>
+                    <circle cx="40" cy="45" r="2" fill="#000000"/>
+                    <circle cx="60" cy="45" r="2" fill="#000000"/>
+                    <path d="M45 60 Q50 65 55 60" stroke="#ffffff" stroke-width="2" fill="none"/>
+                    <defs>
+                        <linearGradient id="octopusGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#003366"/>
+                            <stop offset="100%" stop-color="#006699"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>Octopus Future</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="species.html">章鱼种类</a></li>
+                <li><a href="intelligence.html">章鱼智慧</a></li>
+                <li><a href="technology.html">章鱼与科技</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>探索深海的智慧生物</h1>
+            <p>章鱼：未来科技的灵感之源</p>
+            <a href="intelligence.html" class="btn-primary">了解更多</a>
+        </div>
+        <div class="hero-octopus">
+            <svg width="400" height="400" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <!-- 章鱼身体 -->
+                <ellipse cx="100" cy="120" rx="60" ry="80" fill="url(#bodyGradient)" opacity="0.8"/>
+                
+                <!-- 触手 -->
+                <path d="M60 150 Q40 180 30 200" stroke="url(#tentacleGradient)" stroke-width="15" fill="none" stroke-linecap="round"/>
+                <path d="M80 160 Q70 190 60 210" stroke="url(#tentacleGradient)" stroke-width="12" fill="none" stroke-linecap="round"/>
+                <path d="M120 160 Q130 190 140 210" stroke="url(#tentacleGradient)" stroke-width="12" fill="none" stroke-linecap="round"/>
+                <path d="M140 150 Q160 180 170 200" stroke="url(#tentacleGradient)" stroke-width="15" fill="none" stroke-linecap="round"/>
+                
+                <!-- 眼睛 -->
+                <circle cx="80" cy="100" r="15" fill="#ffffff"/>
+                <circle cx="120" cy="100" r="15" fill="#ffffff"/>
+                <circle cx="80" cy="100" r="8" fill="#003366"/>
+                <circle cx="120" cy="100" r="8" fill="#003366"/>
+                <circle cx="80" cy="100" r="3" fill="#ffffff"/>
+                <circle cx="120" cy="100" r="3" fill="#ffffff"/>
+                
+                <!-- 吸盘 -->
+                <circle cx="45" cy="190" r="3" fill="#ffffff" opacity="0.5"/>
+                <circle cx="55" cy="200" r="2" fill="#ffffff" opacity="0.5"/>
+                <circle cx="145" cy="190" r="3" fill="#ffffff" opacity="0.5"/>
+                <circle cx="135" cy="200" r="2" fill="#ffffff" opacity="0.5"/>
+                
+                <!-- 发光效果 -->
+                <circle cx="100" cy="120" r="80" fill="#00ffff" opacity="0.1"/>
+                <circle cx="100" cy="120" r="100" fill="#00ffff" opacity="0.05"/>
+                
+                <defs>
+                    <linearGradient id="bodyGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#003366"/>
+                        <stop offset="100%" stop-color="#006699"/>
+                    </linearGradient>
+                    <linearGradient id="tentacleGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#003366"/>
+                        <stop offset="100%" stop-color="#006699"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main class="main-content">
+        <!-- 章鱼简介 -->
+        <section class="intro">
+            <div class="container">
+                <h2>章鱼：海洋中的智能奇迹</h2>
+                <div class="intro-grid">
+                    <div class="intro-text">
+                        <p>章鱼是地球上最神秘、最智能的海洋生物之一。作为头足类动物的代表，它们拥有三颗心脏、九个大脑和能够瞬间变色的皮肤。</p>
+                        <p>章鱼的神经系统约有5亿个神经元，其中超过2/3分布在触手中，使它们能够独立控制每条触手完成复杂任务。</p>
+                        <p>科学家们正在研究章鱼的独特生物学特性，希望从中获得启发，开发出新一代的人工智能和生物材料。</p>
+                    </div>
+                    <div class="intro-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">颗心脏</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">9</div>
+                            <div class="stat-label">个大脑</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">5亿</div>
+                            <div class="stat-label">神经元</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">1000+</div>
+                            <div class="stat-label">种颜色变化</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 未来科技应用 -->
+        <section class="tech-applications">
+            <div class="container">
+                <h2>章鱼启发的未来科技</h2>
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <svg width="60" height="60" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 50 Q50 20 80 50 Q50 80 20 50" stroke="#00ffff" stroke-width="3" fill="none"/>
+                                <circle cx="50" cy="50" r="20" fill="#003366" opacity="0.5"/>
+                                <path d="M40 50 L60 50" stroke="#00ffff" stroke-width="2"/>
+                                <path d="M50 40 L50 60" stroke="#00ffff" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>变色材料</h3>
+                        <p>模仿章鱼皮肤的变色能力，开发自适应伪装材料，应用于军事和医疗领域。</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <svg width="60" height="60" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M30 20 L70 20 L70 80 L30 80 Z" fill="#003366" opacity="0.5"/>
+                                <path d="M40 30 L60 30 L60 70 L40 70 Z" fill="#006699" opacity="0.7"/>
+                                <path d="M45 40 L55 40 L55 60 L45 60 Z" fill="#00ffff" opacity="0.9"/>
+                            </svg>
+                        </div>
+                        <h3>柔性机器人</h3>
+                        <p>基于章鱼触手的柔性结构，开发新一代机器人，能够在复杂环境中灵活移动。</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <svg width="60" height="60" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="40" fill="#003366" opacity="0.5"/>
+                                <path d="M30 50 Q50 30 70 50" stroke="#00ffff" stroke-width="3" fill="none"/>
+                                <path d="M30 50 Q50 70 70 50" stroke="#00ffff" stroke-width="3" fill="none"/>
+                                <circle cx="50" cy="50" r="5" fill="#00ffff"/>
+                            </svg>
+                        </div>
+                        <h3>人工智能</h3>
+                        <p>研究章鱼的分布式神经系统，开发新型AI算法，实现更高效的信息处理。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 探索更多 -->
+        <section class="explore-more">
+            <div class="container">
+                <h2>深入探索章鱼世界</h2>
+                <div class="explore-grid">
+                    <a href="species.html" class="explore-card">
+                        <div class="explore-image">
+                            <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="100" cy="100" r="80" fill="url(#speciesGradient)" opacity="0.7"/>
+                                <path d="M60 80 L40 60" stroke="#ffffff" stroke-width="2" fill="none"/>
+                                <path d="M140 80 L160 60" stroke="#ffffff" stroke-width="2" fill="none"/>
+                                <circle cx="80" cy="90" r="10" fill="#ffffff"/>
+                                <circle cx="120" cy="90" r="10" fill="#ffffff"/>
+                                <circle cx="80" cy="90" r="5" fill="#003366"/>
+                                <circle cx="120" cy="90" r="5" fill="#003366"/>
+                                <defs>
+                                    <linearGradient id="speciesGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#003366"/>
+                                        <stop offset="100%" stop-color="#0099cc"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3>章鱼种类</h3>
+                        <p>发现超过300种章鱼的独特特征和栖息地</p>
+                    </a>
+                    <a href="intelligence.html" class="explore-card">
+                        <div class="explore-image">
+                            <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M50 150 L150 150 L120 50 L80 50 Z" fill="url(#intelligenceGradient)" opacity="0.7"/>
+                                <circle cx="100" cy="100" r="20" fill="#ffffff" opacity="0.5"/>
+                                <path d="M90 90 L110 90" stroke="#ffffff" stroke-width="2"/>
+                                <path d="M90 100 L110 100" stroke="#ffffff" stroke-width="2"/>
+                                <path d="M90 110 L110 110" stroke="#ffffff" stroke-width="2"/>
+                                <defs>
+                                    <linearGradient id="intelligenceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#006699"/>
+                                        <stop offset="100%" stop-color="#00ccff"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3>章鱼智慧</h3>
+                        <p>探索章鱼惊人的学习能力和问题解决技巧</p>
+                    </a>
+                    <a href="technology.html" class="explore-card">
+                        <div class="explore-image">
+                            <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="40" y="40" width="120" height="120" fill="url(#techGradient)" opacity="0.7" rx="10"/>
+                                <circle cx="100" cy="100" r="30" fill="#003366" opacity="0.5"/>
+                                <path d="M80 100 L120 100" stroke="#00ffff" stroke-width="3"/>
+                                <path d="M100 80 L100 120" stroke="#00ffff" stroke-width="3"/>
+                                <defs>
+                                    <linearGradient id="techGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#003366"/>
+                                        <stop offset="100%" stop-color="#00ffff"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3>章鱼与科技</h3>
+                        <p>了解章鱼如何启发未来科技的发展</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="45" fill="url(#footerOctopusGradient)" opacity="0.9"/>
+                        <path d="M30 40 Q20 30 15 20 L10 10" stroke="#00ffff" stroke-width="2" fill="none"/>
+                        <path d="M70 40 Q80 30 85 20 L90 10" stroke="#00ffff" stroke-width="2" fill="none"/>
+                        <circle cx="40" cy="45" r="5" fill="#ffffff"/>
+                        <circle cx="60" cy="45" r="5" fill="#ffffff"/>
+                        <defs>
+                            <linearGradient id="footerOctopusGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#003366"/>
+                                <stop offset="100%" stop-color="#006699"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span>Octopus Future</span>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">首页</a>
+                    <a href="species.html">章鱼种类</a>
+                    <a href="intelligence.html">章鱼智慧</a>
+                    <a href="technology.html">章鱼与科技</a>
+                </div>
+                <div class="footer-info">
+                    <p>© 2024 Octopus Future. 探索深海智能，启发未来科技。</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
